@@ -54,7 +54,7 @@ The network separates two departments (IT and HR) using VLANs and provides inter
 - Router-on-a-Stick
 - 802.1Q Subinterfaces
 - Inter-VLAN Routing
-- Default Static Route
+- DHCP-learned Default Route
 
 ### NAT and Internet Access
 
